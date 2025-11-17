@@ -1,0 +1,28 @@
+# macOS system files
+.DS_Store
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# MLflow run data (optional: include if you don't want massive folders synced)
+mlruns/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VSCode or PyCharm configs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+
